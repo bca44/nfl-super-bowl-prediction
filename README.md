@@ -85,4 +85,4 @@ Potential next steps include:
 
 ## Data
 
-NFL data is accessed through the open-source [nflverse](https://nflverse.nflverse.com/) ecosystem using `nflreadr` in R and `nflreadpy` in Python.
+NFL data is accessed through the open-source [nflverse](https://github.com/nflverse) ecosystem using `nflreadr` in R and `nflreadpy` in Python.
